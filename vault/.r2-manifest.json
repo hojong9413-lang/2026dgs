@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:44:45.242Z",
+  "updatedAt": "2026-12-01T12:51:19.702Z",
   "publicUrl": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev",
   "files": {
     "03_회의록/착수보고회/01_착수보고발표_녹취.m4a": {
@@ -713,6 +713,22 @@
       "size": 530477,
       "updatedAt": "2026-11-12T01:33:48.387Z",
       "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/90_%EB%B3%B4%EC%95%88_AI_%EA%B8%B0%ED%83%80%ED%8C%8C%EC%9D%BC/%EC%A0%9C%EC%B6%9C/%EB%8C%80%EA%B5%AC%EC%84%9DFGI_%EC%82%AC%EC%9A%A9%EC%9E%90_%EA%B5%AC%EA%B5%B4%EC%84%A4%EB%AC%B8%ED%8F%BC_%EC%82%AC%EC%9A%A9%EC%9E%90%EB%8F%99%EC%9D%98%ED%99%94%EB%A9%B4_20261112.pdf"
+    },
+    "90_보안_AI_기타파일/제출/[붙임 5-1] 개인정보파기 확인서_FGI참가시청자_선정자.pdf": {
+      "name": "[붙임 5-1] 개인정보파기 확인서_FGI참가시청자_선정자.pdf",
+      "path": "90_보안_AI_기타파일/제출/[붙임 5-1] 개인정보파기 확인서_FGI참가시청자_선정자.pdf",
+      "extension": ".pdf",
+      "size": 81334,
+      "updatedAt": "2026-12-01T12:48:55.272Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/90_%EB%B3%B4%EC%95%88_AI_%EA%B8%B0%ED%83%80%ED%8C%8C%EC%9D%BC/%EC%A0%9C%EC%B6%9C/%5B%EB%B6%99%EC%9E%84%205-1%5D%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%ED%8C%8C%EA%B8%B0%20%ED%99%95%EC%9D%B8%EC%84%9C_FGI%EC%B0%B8%EA%B0%80%EC%8B%9C%EC%B2%AD%EC%9E%90_%EC%84%A0%EC%A0%95%EC%9E%90.pdf"
+    },
+    "90_보안_AI_기타파일/제출/[붙임 5-1] 개인정보파기 확인서_FGI참가시청자_업계.pdf": {
+      "name": "[붙임 5-1] 개인정보파기 확인서_FGI참가시청자_업계.pdf",
+      "path": "90_보안_AI_기타파일/제출/[붙임 5-1] 개인정보파기 확인서_FGI참가시청자_업계.pdf",
+      "extension": ".pdf",
+      "size": 78722,
+      "updatedAt": "2026-12-01T12:49:30.570Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/90_%EB%B3%B4%EC%95%88_AI_%EA%B8%B0%ED%83%80%ED%8C%8C%EC%9D%BC/%EC%A0%9C%EC%B6%9C/%5B%EB%B6%99%EC%9E%84%205-1%5D%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%ED%8C%8C%EA%B8%B0%20%ED%99%95%EC%9D%B8%EC%84%9C_FGI%EC%B0%B8%EA%B0%80%EC%8B%9C%EC%B2%AD%EC%9E%90_%EC%97%85%EA%B3%84.pdf"
     }
   }
 }
