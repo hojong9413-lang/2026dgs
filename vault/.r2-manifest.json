@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:46:30.825Z",
+  "updatedAt": "2026-12-01T02:15:31.490Z",
   "publicUrl": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev",
   "files": {
     "03_회의록/착수보고회/01_착수보고발표_녹취.m4a": {
@@ -857,6 +857,30 @@
       "size": 29937311,
       "updatedAt": "2026-10-11T01:38:36.383Z",
       "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/03_%ED%9A%8C%EC%9D%98%EB%A1%9D/%EC%B0%A9%EC%88%98%EB%B3%B4%EA%B3%A0%ED%9A%8C/%EB%8C%80%EA%B5%AC%EC%84%9DFGI_%EC%B0%A9%EC%88%98%EB%B3%B4%EA%B3%A0_20261012_%EC%B5%9C%EC%A2%85.pptx"
+    },
+    "50_FGI/FGI 사용자/준비파일/FGI참가자모집요강.pdf": {
+      "name": "FGI참가자모집요강.pdf",
+      "path": "50_FGI/FGI 사용자/준비파일/FGI참가자모집요강.pdf",
+      "extension": ".pdf",
+      "size": 334701,
+      "updatedAt": "2026-10-09T08:09:16.577Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/50_FGI/FGI%20%EC%82%AC%EC%9A%A9%EC%9E%90/%EC%A4%80%EB%B9%84%ED%8C%8C%EC%9D%BC/FGI%EC%B0%B8%EA%B0%80%EC%9E%90%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf"
+    },
+    "90_보안_AI_기타파일/제출/공문_투어리즘인사이트_AI도구사용신청_20261013.pdf": {
+      "name": "공문_투어리즘인사이트_AI도구사용신청_20261013.pdf",
+      "path": "90_보안_AI_기타파일/제출/공문_투어리즘인사이트_AI도구사용신청_20261013.pdf",
+      "extension": ".pdf",
+      "size": 341044,
+      "updatedAt": "2026-10-12T15:11:58.064Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/90_%EB%B3%B4%EC%95%88_AI_%EA%B8%B0%ED%83%80%ED%8C%8C%EC%9D%BC/%EC%A0%9C%EC%B6%9C/%EA%B3%B5%EB%AC%B8_%ED%88%AC%EC%96%B4%EB%A6%AC%EC%A6%98%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8_AI%EB%8F%84%EA%B5%AC%EC%82%AC%EC%9A%A9%EC%8B%A0%EC%B2%AD_20261013.pdf"
+    },
+    "90_보안_AI_기타파일/제출/대구석FGI_사용자_구굴설문폼_사용자동의화면_20261112.pdf": {
+      "name": "대구석FGI_사용자_구굴설문폼_사용자동의화면_20261112.pdf",
+      "path": "90_보안_AI_기타파일/제출/대구석FGI_사용자_구굴설문폼_사용자동의화면_20261112.pdf",
+      "extension": ".pdf",
+      "size": 530477,
+      "updatedAt": "2026-11-12T01:33:48.387Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/90_%EB%B3%B4%EC%95%88_AI_%EA%B8%B0%ED%83%80%ED%8C%8C%EC%9D%BC/%EC%A0%9C%EC%B6%9C/%EB%8C%80%EA%B5%AC%EC%84%9DFGI_%EC%82%AC%EC%9A%A9%EC%9E%90_%EA%B5%AC%EA%B5%B4%EC%84%A4%EB%AC%B8%ED%8F%BC_%EC%82%AC%EC%9A%A9%EC%9E%90%EB%8F%99%EC%9D%98%ED%99%94%EB%A9%B4_20261112.pdf"
     }
   }
 }
