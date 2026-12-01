@@ -36,6 +36,7 @@ function scanVault(
     // 제외할 시스템 폴더/파일
     if (
       entry.name === ".obsidian" ||
+      entry.name === ".trash" ||
       entry.name === ".git" ||
       entry.name === ".DS_Store" ||
       entry.name === ".r2-manifest.json" ||

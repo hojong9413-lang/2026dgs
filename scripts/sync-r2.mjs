@@ -433,6 +433,38 @@ async function main() {
     console.log(`   ✅ 완료 (${uploadedCount}건): ${file.name}`);
   }
 
+  // --prune 옵션 지정 시 로컬 vault에 더 이상 존재하지 않는 R2 고아 파일 삭제
+  const shouldPrune = process.argv.includes("--prune");
+  let prunedCount = 0;
+  let prunedBytes = 0;
+  if (shouldPrune) {
+    const localPaths = new Set(targetFiles.map((f) => f.path));
+    const orphanKeys = Object.keys(updatedFilesMap).filter((relPath) => {
+      if (localPaths.has(relPath)) return false;
+      return !fs.existsSync(path.join(VAULT_ROOT, relPath));
+    });
+
+    if (orphanKeys.length > 0) {
+      console.log(`\n🧹 R2 고아 파일 정리 시작: 총 ${orphanKeys.length}건`);
+      for (const relPath of orphanKeys) {
+        const entry = updatedFilesMap[relPath];
+        const sizeMB = ((entry?.size || 0) / (1024 * 1024)).toFixed(2);
+        console.log(`🗑️ 삭제 중: ${relPath} (${sizeMB} MB)...`);
+        await s3RequestWithRetry({
+          method: "DELETE",
+          objectKey: relPath,
+        });
+        prunedBytes += entry?.size || 0;
+        delete updatedFilesMap[relPath];
+        prunedCount++;
+        saveManifest();
+      }
+      console.log(`   ✅ 고아 파일 ${prunedCount}건 삭제 완료 (${(prunedBytes / (1024 * 1024)).toFixed(2)} MB 절감)`);
+    } else {
+      console.log("\n🧹 정리할 R2 고아 파일이 없습니다.");
+    }
+  }
+
   saveManifest();
 
   // Vercel 배포 시 이미 R2에 동기화된 대용량/미디어 파일이 Serverless Function에 중복 포함되지 않도록 .vercelignore 자동 갱신
