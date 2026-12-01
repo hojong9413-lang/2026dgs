@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:15:22.010Z",
+  "updatedAt": "2026-12-01T01:40:43.665Z",
   "publicUrl": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev",
   "files": {
     "03_회의록/착수보고회/01_착수보고발표_녹취.m4a": {
@@ -777,6 +777,70 @@
       "size": 32563531,
       "updatedAt": "2026-11-30T14:07:48.430Z",
       "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/80_%EC%B5%9C%EC%A2%85%EA%B2%B0%EA%B3%BC%EB%B3%B4%EA%B3%A0/%EB%8C%80%EA%B5%AC%EC%84%9DFGI_%EC%99%84%EB%A3%8C%EB%B3%B4%EA%B3%A0%EC%84%9C_20261130_v2.pptx"
+    },
+    "90_보안_AI_기타파일/메뉴얼/(참고) 개인정보 자동화관리 시스템 상세이용 매뉴얼(수탁업체).pdf": {
+      "name": "(참고) 개인정보 자동화관리 시스템 상세이용 매뉴얼(수탁업체).pdf",
+      "path": "90_보안_AI_기타파일/메뉴얼/(참고) 개인정보 자동화관리 시스템 상세이용 매뉴얼(수탁업체).pdf",
+      "extension": ".pdf",
+      "size": 12429842,
+      "updatedAt": "2026-10-12T11:50:03.698Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/90_%EB%B3%B4%EC%95%88_AI_%EA%B8%B0%ED%83%80%ED%8C%8C%EC%9D%BC/%EB%A9%94%EB%89%B4%EC%96%BC/%28%EC%B0%B8%EA%B3%A0%29%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9E%90%EB%8F%99%ED%99%94%EA%B4%80%EB%A6%AC%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%83%81%EC%84%B8%EC%9D%B4%EC%9A%A9%20%EB%A7%A4%EB%89%B4%EC%96%BC%28%EC%88%98%ED%83%81%EC%97%85%EC%B2%B4%29.pdf"
+    },
+    "90_보안_AI_기타파일/메뉴얼/2026년 한국관광공사 용역사업 보안관리 교육교재_V1.0.pdf": {
+      "name": "2026년 한국관광공사 용역사업 보안관리 교육교재_V1.0.pdf",
+      "path": "90_보안_AI_기타파일/메뉴얼/2026년 한국관광공사 용역사업 보안관리 교육교재_V1.0.pdf",
+      "extension": ".pdf",
+      "size": 1087907,
+      "updatedAt": "2026-10-12T11:34:48.068Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/90_%EB%B3%B4%EC%95%88_AI_%EA%B8%B0%ED%83%80%ED%8C%8C%EC%9D%BC/%EB%A9%94%EB%89%B4%EC%96%BC/2026%EB%85%84%20%ED%95%9C%EA%B5%AD%EA%B4%80%EA%B4%91%EA%B3%B5%EC%82%AC%20%EC%9A%A9%EC%97%AD%EC%82%AC%EC%97%85%20%EB%B3%B4%EC%95%88%EA%B4%80%EB%A6%AC%20%EA%B5%90%EC%9C%A1%EA%B5%90%EC%9E%AC_V1.0.pdf"
+    },
+    "90_보안_AI_기타파일/메뉴얼/붙임1_한국관광공사_AI윤리가이드라인(2026.7.).pdf": {
+      "name": "붙임1_한국관광공사_AI윤리가이드라인(2026.7.).pdf",
+      "path": "90_보안_AI_기타파일/메뉴얼/붙임1_한국관광공사_AI윤리가이드라인(2026.7.).pdf",
+      "extension": ".pdf",
+      "size": 243189,
+      "updatedAt": "2026-10-12T11:32:17.807Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/90_%EB%B3%B4%EC%95%88_AI_%EA%B8%B0%ED%83%80%ED%8C%8C%EC%9D%BC/%EB%A9%94%EB%89%B4%EC%96%BC/%EB%B6%99%EC%9E%841_%ED%95%9C%EA%B5%AD%EA%B4%80%EA%B4%91%EA%B3%B5%EC%82%AC_AI%EC%9C%A4%EB%A6%AC%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8%282026.7.%29.pdf"
+    },
+    "90_보안_AI_기타파일/제출/[붙임 5-1] 개인정보파기 확인서_FGI참가시청자_미선정자.pdf": {
+      "name": "[붙임 5-1] 개인정보파기 확인서_FGI참가시청자_미선정자.pdf",
+      "path": "90_보안_AI_기타파일/제출/[붙임 5-1] 개인정보파기 확인서_FGI참가시청자_미선정자.pdf",
+      "extension": ".pdf",
+      "size": 82668,
+      "updatedAt": "2026-11-19T15:33:36.008Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/90_%EB%B3%B4%EC%95%88_AI_%EA%B8%B0%ED%83%80%ED%8C%8C%EC%9D%BC/%EC%A0%9C%EC%B6%9C/%5B%EB%B6%99%EC%9E%84%205-1%5D%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%ED%8C%8C%EA%B8%B0%20%ED%99%95%EC%9D%B8%EC%84%9C_FGI%EC%B0%B8%EA%B0%80%EC%8B%9C%EC%B2%AD%EC%9E%90_%EB%AF%B8%EC%84%A0%EC%A0%95%EC%9E%90.pdf"
+    },
+    "90_보안_AI_기타파일/제출/[양식] 수탁업체 개인정보보호 교육이수 확인서.hwp": {
+      "name": "[양식] 수탁업체 개인정보보호 교육이수 확인서.hwp",
+      "path": "90_보안_AI_기타파일/제출/[양식] 수탁업체 개인정보보호 교육이수 확인서.hwp",
+      "extension": ".hwp",
+      "size": 53895680,
+      "updatedAt": "2026-10-14T08:02:08.355Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/90_%EB%B3%B4%EC%95%88_AI_%EA%B8%B0%ED%83%80%ED%8C%8C%EC%9D%BC/%EC%A0%9C%EC%B6%9C/%5B%EC%96%91%EC%8B%9D%5D%20%EC%88%98%ED%83%81%EC%97%85%EC%B2%B4%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%20%EA%B5%90%EC%9C%A1%EC%9D%B4%EC%88%98%20%ED%99%95%EC%9D%B8%EC%84%9C.hwp"
+    },
+    "90_보안_AI_기타파일/제출/[양식] 용역사업 보안관리 교육결과서.hwp": {
+      "name": "[양식] 용역사업 보안관리 교육결과서.hwp",
+      "path": "90_보안_AI_기타파일/제출/[양식] 용역사업 보안관리 교육결과서.hwp",
+      "extension": ".hwp",
+      "size": 53902336,
+      "updatedAt": "2026-10-14T08:01:10.915Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/90_%EB%B3%B4%EC%95%88_AI_%EA%B8%B0%ED%83%80%ED%8C%8C%EC%9D%BC/%EC%A0%9C%EC%B6%9C/%5B%EC%96%91%EC%8B%9D%5D%20%EC%9A%A9%EC%97%AD%EC%82%AC%EC%97%85%20%EB%B3%B4%EC%95%88%EA%B4%80%EB%A6%AC%20%EA%B5%90%EC%9C%A1%EA%B2%B0%EA%B3%BC%EC%84%9C.hwp"
+    },
+    "90_보안_AI_기타파일/제출/수탁업체 개인정보보호 교육이수 확인서_20261014.pdf": {
+      "name": "수탁업체 개인정보보호 교육이수 확인서_20261014.pdf",
+      "path": "90_보안_AI_기타파일/제출/수탁업체 개인정보보호 교육이수 확인서_20261014.pdf",
+      "extension": ".pdf",
+      "size": 537057,
+      "updatedAt": "2026-10-14T09:21:08.484Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/90_%EB%B3%B4%EC%95%88_AI_%EA%B8%B0%ED%83%80%ED%8C%8C%EC%9D%BC/%EC%A0%9C%EC%B6%9C/%EC%88%98%ED%83%81%EC%97%85%EC%B2%B4%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%20%EA%B5%90%EC%9C%A1%EC%9D%B4%EC%88%98%20%ED%99%95%EC%9D%B8%EC%84%9C_20261014.pdf"
+    },
+    "90_보안_AI_기타파일/제출/용역사업 보안관리 교육결과서_20261014.pdf": {
+      "name": "용역사업 보안관리 교육결과서_20261014.pdf",
+      "path": "90_보안_AI_기타파일/제출/용역사업 보안관리 교육결과서_20261014.pdf",
+      "extension": ".pdf",
+      "size": 375282,
+      "updatedAt": "2026-10-14T09:20:44.022Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/90_%EB%B3%B4%EC%95%88_AI_%EA%B8%B0%ED%83%80%ED%8C%8C%EC%9D%BC/%EC%A0%9C%EC%B6%9C/%EC%9A%A9%EC%97%AD%EC%82%AC%EC%97%85%20%EB%B3%B4%EC%95%88%EA%B4%80%EB%A6%AC%20%EA%B5%90%EC%9C%A1%EA%B2%B0%EA%B3%BC%EC%84%9C_20261014.pdf"
     }
   }
 }
