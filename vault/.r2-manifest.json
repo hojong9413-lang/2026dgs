@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:40:43.665Z",
+  "updatedAt": "2026-12-01T01:44:38.332Z",
   "publicUrl": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev",
   "files": {
     "03_회의록/착수보고회/01_착수보고발표_녹취.m4a": {
@@ -841,6 +841,22 @@
       "size": 375282,
       "updatedAt": "2026-10-14T09:20:44.022Z",
       "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/90_%EB%B3%B4%EC%95%88_AI_%EA%B8%B0%ED%83%80%ED%8C%8C%EC%9D%BC/%EC%A0%9C%EC%B6%9C/%EC%9A%A9%EC%97%AD%EC%82%AC%EC%97%85%20%EB%B3%B4%EC%95%88%EA%B4%80%EB%A6%AC%20%EA%B5%90%EC%9C%A1%EA%B2%B0%EA%B3%BC%EC%84%9C_20261014.pdf"
+    },
+    "03_회의록/착수보고회/대구석FGI_착수보고_20261012_최종.pdf": {
+      "name": "대구석FGI_착수보고_20261012_최종.pdf",
+      "path": "03_회의록/착수보고회/대구석FGI_착수보고_20261012_최종.pdf",
+      "extension": ".pdf",
+      "size": 13430810,
+      "updatedAt": "2026-10-11T01:39:58.970Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/03_%ED%9A%8C%EC%9D%98%EB%A1%9D/%EC%B0%A9%EC%88%98%EB%B3%B4%EA%B3%A0%ED%9A%8C/%EB%8C%80%EA%B5%AC%EC%84%9DFGI_%EC%B0%A9%EC%88%98%EB%B3%B4%EA%B3%A0_20261012_%EC%B5%9C%EC%A2%85.pdf"
+    },
+    "03_회의록/착수보고회/대구석FGI_착수보고_20261012_최종.pptx": {
+      "name": "대구석FGI_착수보고_20261012_최종.pptx",
+      "path": "03_회의록/착수보고회/대구석FGI_착수보고_20261012_최종.pptx",
+      "extension": ".pptx",
+      "size": 29937311,
+      "updatedAt": "2026-10-11T01:38:36.383Z",
+      "r2Url": "https://pub-a68ee219ff734434855a3a368f617eb2.r2.dev/03_%ED%9A%8C%EC%9D%98%EB%A1%9D/%EC%B0%A9%EC%88%98%EB%B3%B4%EA%B3%A0%ED%9A%8C/%EB%8C%80%EA%B5%AC%EC%84%9DFGI_%EC%B0%A9%EC%88%98%EB%B3%B4%EA%B3%A0_20261012_%EC%B5%9C%EC%A2%85.pptx"
     }
   }
 }
